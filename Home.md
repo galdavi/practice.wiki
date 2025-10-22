@@ -1,4 +1,2 @@
-Welcome to the practice wiki!
-<span style="color:red">This text is red</span>
+This is <span style="color:orange">important</span> for visibility.
 
-<span style="color:#007acc">This text is blue</span>
